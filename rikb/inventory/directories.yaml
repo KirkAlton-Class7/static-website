@@ -1,0 +1,7 @@
+---
+tracked_regular_files: 20
+sampled_file_count: 2
+directories:
+  - id: DIR-001
+    repo_relative_path: terraform
+    tracked_entries: 6

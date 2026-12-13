@@ -1,0 +1,21 @@
+---
+id: REPO-001
+type: repository
+name: static-website
+purpose: The README introduction mentions labs, Google Cloud, Terraform.
+repository_type:
+  - infrastructure as code
+languages_by_file_extension:
+  Terraform: 5
+  HTML: 2
+  Markdown: 1
+source_commit: 0a91e16f0f81934c3cfd9b3e21552cf9b1087820
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity
